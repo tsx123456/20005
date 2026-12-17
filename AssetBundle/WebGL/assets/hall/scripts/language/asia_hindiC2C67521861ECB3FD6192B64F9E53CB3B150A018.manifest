@@ -1,0 +1,18 @@
+ManifestFileVersion: 0
+CRC: 3607518973
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bd2a5646416fe7ca2659f44b0ecfe6ad
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Hall/Scripts/language/Asia_Hindi/messagetext.lua.bytes
+- Assets/Hall/Scripts/language/Asia_Hindi/resname.lua.bytes
+Dependencies: []

@@ -1,0 +1,18 @@
+ManifestFileVersion: 0
+CRC: 134413580
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 39938de402885da15c8b57d47b149d87
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Hall/Scripts/language/cn_CH/messagetext.lua.bytes
+- Assets/Hall/Scripts/language/cn_CH/resname.lua.bytes
+Dependencies: []
